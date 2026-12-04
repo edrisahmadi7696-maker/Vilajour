@@ -1,0 +1,19 @@
+User-agent: *
+
+Disallow: /admin
+Disallow: /account
+Disallow: /booking/
+Disallow: /confirmation/
+Disallow: /trips
+Disallow: /favorites
+Disallow: /host/listings
+Disallow: /host/requests
+Disallow: /host/reservations
+Disallow: /host/account
+Disallow: /host/new
+Disallow: /seo/
+Disallow: /api/
+
+Allow: /
+
+Sitemap: https://villa.vilajour.ir/sitemap.xml

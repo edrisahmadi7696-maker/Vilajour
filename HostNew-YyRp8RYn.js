@@ -1,0 +1,1 @@
+import{j as t}from"./index-DCdQTNUw.js";import{H as o}from"./HostShell-BQHUpm7i.js";import{H as r}from"./HostWizard-DbJ6OjXC.js";import"./react-DxXa7tbh.js";import"./dates-gYPmPvqB.js";import"./leaflet-Di1BHV7J.js";import"./hostStyle-C0Bhv0ws.js";function l(){return t.jsx(o,{title:"افزودن اقامتگاه",active:"listings",children:t.jsx(r,{})})}export{l as HostNew};
